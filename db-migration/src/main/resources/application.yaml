@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    driver-class-name: ${POSTGRES_DRIVER:org.postgresql.Driver}
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5432/client_db}
+    username: ${POSTGRES_USERNAME:postgres}
+    password: ${POSTGRES_PASSWORD:postgres}
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/main.xml
